@@ -1,0 +1,58 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+#cabecera-global{
+    background-color: #0F172A;
+    color: #FFFFFF;
+    text-align: center;
+}
+#cabecera-global h1{
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.anclas-rapidas{
+    text-decoration: none;
+    color: #EAB308;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.tabla-reporte{
+    width: 100%;
+    border-collapse: collapse;
+}
+.tabla-reporte th{
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    text-align: center;
+}
+.tabla-reporte td:nth-child(4), .tabla-reporte td:nth-child(5){
+    text-align: right;
+}
+.tabla-reporte td{
+    text-align: left;
+}
+.tabla-reporte tfoot{
+    background-color: #CBD5E1;
+    font-weight: bold;
+    text-align: center;
+}
+.estado-aprobado{
+    color: #15803D;
+    font-weight: bold;
+}
+.estado-observado{
+    color: #B91C1C;
+    text-decoration: underline;
+}
+figcaption{
+    font-size: 0.8rem;
+    color: #64748B;
+    text-align: right;
+}
+mark{
+    background-color: #000000;
+    color: #FBBF24;
+    font-weight: bold;
+}
